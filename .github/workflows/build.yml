@@ -9,7 +9,7 @@ on:
       - master
 
 env:
-  RELEASE: 4.6.0.13
+  RELEASE: 5.0.0.76
 
 jobs:
   build:
